@@ -7,7 +7,7 @@ https://twiggy-app.netlify.app/
 3)Genie, a streaming chat agent with visible tool calls and a live cart, plus an eval script.
 
 Technologies used :
-![Static Badge](https://img.shields.io/badge/python-programming-yellow)
+![Static Badge](https://img.shields.io/badge/python-yellow)
 ![Static Badge](https://img.shields.io/badge/html-blue)
 ![Static Badge](https://img.shields.io/badge/json-grey)
 
